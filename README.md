@@ -15,8 +15,8 @@ npm test
 | `chromium` | direct CDP | 2 failed, each after the full action timeout (~30 s) |
 
 ```
- ✓ |webkit| tests/aria-disabled.e2e.ts (2 tests) 849ms
- ❯ |chromium| tests/aria-disabled.e2e.ts (2 tests | 2 failed) 59.70s
+ ✓ |webkit| tests/aria-disabled.e2e.ts (2 tests) 861ms
+ ❯ |chromium| tests/aria-disabled.e2e.ts (2 tests | 2 failed) 59.72s
 
  FAIL  |chromium| tests/aria-disabled.e2e.ts > click() reaches a heading inside an aria-disabled container
 ACTION_FAILED: the element cannot take the action: it is disabled: getByRole("heading", name: "Pro plan")
@@ -27,4 +27,4 @@ ACTION_FAILED: the element cannot take the action: it is read-only: getByLabel("
 
 Expected: all 4 pass. A heading takes no disabled state, and `aria-readonly` does not apply to an editing host with no role. The WebKit target and e2e's own assertions agree on that.
 
-Checked with e2e 0.27.0-nightly-20261218142821 and @e2e-dev/web 0.18.0-nightly-20261218142821 from npm, Chromium 160.0.8195.19, on Node 24 (`.nvmrc`). The CDP engine is not in a stable release yet, so this repository pins the nightly.
+Checked with e2e 0.27.0-nightly-20261219031729 and @e2e-dev/web 0.18.0-nightly-20261219031729 from npm, Chromium 160.0.8195.19, on Node 24 (`.nvmrc`). The CDP engine is not in a stable release yet, so this repository pins the nightly.
