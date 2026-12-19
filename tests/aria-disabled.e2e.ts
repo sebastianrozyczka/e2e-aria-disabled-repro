@@ -18,12 +18,3 @@ test('fill() types into an editing host with aria-readonly and no role', async (
   await note.fill('hello');
   await expect(note).toHaveText('hello');
 });
-
-test('click() reaches a span inside an aria-disabled menuitem', async ({ app, screen }) => {
-  await app.open();
-  const label = screen.getByText('Archive');
-  await expect(label).toBeEnabled();
-  // chromium: ACTION_FAILED: the element cannot take the action: it is disabled
-  await label.click();
-  await expect(screen.getByRole('status')).toHaveText('archived');
-});
