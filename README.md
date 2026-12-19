@@ -1,6 +1,6 @@
 # e2e aria-disabled repro
 
-Reproduces how [e2e](https://github.com/e2e-inc/e2e)'s Chromium engine refuses `click()` and `fill()` on elements its own `toBeEnabled()` and `toBeEditable()` pass, when an `aria-disabled` or `aria-readonly` does not apply to their role. Issue: TBD.
+Reproduces how [e2e](https://github.com/e2e-inc/e2e)'s Chromium engine refuses `click()` and `fill()` on elements its own `toBeEnabled()` and `toBeEditable()` pass, when an `aria-disabled` or `aria-readonly` does not apply to their role. Issue: [e2e-inc/e2e#3506](https://github.com/e2e-inc/e2e/issues/3506).
 
 ```bash
 npm install
